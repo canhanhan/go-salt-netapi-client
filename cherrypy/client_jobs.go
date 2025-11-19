@@ -62,7 +62,7 @@ Job retrieves details of a single job
 
 If the job was not found; ErrorJobNotFound will be returned.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--jobs-(jid)
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--jobs-(jid)
 */
 func (c *Client) Job(ctx context.Context, id string) (*JobDetails, error) {
 	req, err := c.newRequest(ctx, "GET", "jobs/"+id, nil)
@@ -96,7 +96,7 @@ func (c *Client) Job(ctx context.Context, id string) (*JobDetails, error) {
 /*
 Jobs retrieves status of all jobs from Salt Master.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--jobs-(jid)
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--jobs-(jid)
 */
 func (c *Client) Jobs(ctx context.Context) ([]Job, error) {
 	req, err := c.newRequest(ctx, "GET", "jobs", nil)

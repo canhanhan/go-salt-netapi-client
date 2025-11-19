@@ -3,8 +3,8 @@ package cherrypy
 /*
 TargetType indicates Salt API which targing mode to use.
 
-https://docs.saltstack.com/en/latest/ref/clients/index.html#salt.client.LocalClient.cmd
-https://docs.saltstack.com/en/latest/topics/targeting/index.html#advanced-targeting-methods
+https://docs.saltproject.io/en/latest/ref/clients/index.html#salt.client.LocalClient.cmd
+https://docs.saltproject.io/en/latest/topics/targeting/index.html#advanced-targeting-methods
 
 See the constants available in this file for possible values.
 */
