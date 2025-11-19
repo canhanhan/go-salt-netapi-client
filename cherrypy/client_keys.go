@@ -64,7 +64,7 @@ type keyGenerateRequest struct {
 /*
 Keys retrieves list of keys from master
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Keys.GET
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Keys.GET
 */
 func (c *Client) Keys(ctx context.Context) (*KeyResult, error) {
 	req, err := c.newRequest(ctx, "GET", "keys", nil)
@@ -87,7 +87,7 @@ Key returns public key of a single minion from master
 
 If the minion is not found on the master ErrorMinionKeyNotFound error is returned.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Keys.GET
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Keys.GET
 */
 func (c *Client) Key(ctx context.Context, id string) (string, error) {
 	req, err := c.newRequest(ctx, "GET", "keys/"+id, nil)
@@ -117,7 +117,7 @@ ErrorKeyPairNotReceived error will be returned.
 
 If force argument is true; existing keys will be overwriten and new keys will be generated.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Keys.POST
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Keys.POST
 */
 func (c *Client) GenerateKeyPair(ctx context.Context, id string, keySize int, force bool) (*MinionKeyPair, error) {
 	data := keyGenerateRequest{

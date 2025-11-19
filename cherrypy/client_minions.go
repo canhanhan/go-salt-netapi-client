@@ -55,7 +55,7 @@ Minion retrieves grains of a single minion from Salt Master
 If the minion is offline; grains will be empty.
 If the requested minion is not known by the master; ErrorMinionNotFound error will be thrown.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--minions-(mid)
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--minions-(mid)
 */
 func (c *Client) Minion(ctx context.Context, id string) (*Minion, error) {
 	minions, err := c.getMinions(ctx, id)
@@ -76,7 +76,7 @@ Minions retrieves grains of all minions on a Salt Master
 
 Grains will be empty for offline minions.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--minions-(mid)
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#get--minions-(mid)
 */
 func (c *Client) Minions(ctx context.Context) ([]Minion, error) {
 	return c.getMinions(ctx, "")
@@ -85,7 +85,7 @@ func (c *Client) Minions(ctx context.Context) ([]Minion, error) {
 /*
 SubmitJobs submits multiple jobs to be executed on minions asynchronously
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Minions.POST
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Minions.POST
 */
 func (c *Client) SubmitJobs(ctx context.Context, jobs []MinionJob) ([]AsyncMinionJobResult, error) {
 	data := make([]submitMinionJob, len(jobs))
@@ -117,7 +117,7 @@ func (c *Client) SubmitJobs(ctx context.Context, jobs []MinionJob) ([]AsyncMinio
 /*
 SubmitJob submits a single job to be executed on minions asynchronously
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Minions.POST
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Minions.POST
 */
 func (c *Client) SubmitJob(ctx context.Context, job MinionJob) (*AsyncMinionJobResult, error) {
 	res, err := c.SubmitJobs(ctx, []MinionJob{job})

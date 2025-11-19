@@ -1,5 +1,5 @@
 // Package cherrypy provides a client to integrate with Salt NetAPI's rest_cherrypy module
-// https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html
+// https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html
 package cherrypy
 
 import (
@@ -31,7 +31,7 @@ type eauth struct {
 }
 
 /*
-Client handles communication with NetAPI rest_cherrypy module (https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html)
+Client handles communication with NetAPI rest_cherrypy module (https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html)
 
 Example usage:
 	client := cherrypy.NewClient("http://master:8000", "admin", "password", "pam")
@@ -52,7 +52,7 @@ type Client struct {
 /*
 NewClient creates a new instance of client
   address: URL of the cherrypy instance on a master (e.g.: https://salt-master:8000)
-  backend: External authentication (eauth) backend (https://docs.saltstack.com/en/latest/topics/eauth/index.html)
+  backend: External authentication (eauth) backend (https://docs.saltproject.io/en/latest/topics/eauth/index.html)
 */
 func NewClient(address string, username string, password string, backend string, skipVerify bool) *Client {
 	a := eauth{

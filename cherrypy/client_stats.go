@@ -8,7 +8,7 @@ import (
 /*
 Stats retrieves CherryPy stats
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#stats
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#stats
 */
 func (c *Client) Stats(ctx context.Context) (map[string]interface{}, error) {
 	req, err := c.newRequest(ctx, "GET", "stats", nil)

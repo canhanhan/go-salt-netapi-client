@@ -9,7 +9,7 @@ import (
 /*
 CommandClient indicates Salt API which client to use
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#usage
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#usage
 
 See the constants available in this file for possible values.
 */
@@ -43,7 +43,7 @@ type runResponse struct {
 /*
 RunCommand runs a command on master using Run endpoint
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Run
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Run
 */
 func (c *Client) RunCommand(ctx context.Context, cmd Command) (interface{}, error) {
 	res, err := c.RunCommands(ctx, []Command{cmd})
@@ -61,7 +61,7 @@ func (c *Client) RunCommand(ctx context.Context, cmd Command) (interface{}, erro
 /*
 RunCommands runs multiple commands on master using Run endpoint
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Run
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Run
 */
 func (c *Client) RunCommands(ctx context.Context, cmds []Command) ([]interface{}, error) {
 	r := make([]map[string]interface{}, len(cmds))

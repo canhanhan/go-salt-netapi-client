@@ -38,7 +38,7 @@ type loginResponse struct {
 /*
 Login establishes a session with rest_cherrypy and retrieves the token
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#login
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#login
 */
 func (c *Client) Login(ctx context.Context) error {
 	data := loginRequest{
@@ -76,7 +76,7 @@ Logout terminates the session with rest_cherrypy and clears the token
 
 Calls to logout will fail with ErrorNotAuthenticated if Login() was not called prior.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#logout
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#logout
 */
 func (c *Client) Logout(ctx context.Context) error {
 	if c.Token == "" {

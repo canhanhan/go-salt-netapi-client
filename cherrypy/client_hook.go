@@ -18,7 +18,7 @@ Hook fires an event on Salt's event bus
 All events are prefixed with salt/netapi/hook.
 Therefore if the id is set to "test"; Salt Reactor will receive "salt/netapi/hook/test" event.
 
-https://docs.saltstack.com/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Webhook.POST
+https://docs.saltproject.io/en/latest/ref/netapi/all/salt.netapi.rest_cherrypy.html#salt.netapi.rest_cherrypy.app.Webhook.POST
 */
 func (c *Client) Hook(ctx context.Context, id string, data interface{}) error {
 	req, err := c.newRequest(ctx, "POST", "hook/"+id, data)
